@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>daniel  — Développeur Web</title>
+  <meta name="description" content="Portfolio de TonNom — développeur web front-end / full-stack. Projets, compétences et contact." />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Daniel Diene</a>
+      <nav class="nav" id="main-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="#home">Accueil</a></li>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#projects">Projets</a></li>
+          <li><a href="#skills">Compétences</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button id="nav-toggle" class="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Ouvrir le menu">
+        <span class="hamburger"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Bonjour, je suis <span class="accent">Daniel Aladji Diene</span></h1>
+          <p class="lead">Développeur web — création d'interfaces rapides, accessibles et modernes. Spécialité : HTML, CSS, JavaScript, React.</p>
+          <p>
+            <a class="btn" href="#projects">Voir mes projets</a>
+            <a class="btn btn-ghost" href="#contact">Me contacter</a>
+          </p>
+        </div>
+        <div class="hero-photo" aria-hidden="true">
+          <!-- Placeholder SVG illustration -->
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="image.png" aria-label="Illustration">
+            <circle cx="100" cy="100" r="90" fill="#e6f0ff"></circle>
+            <rect x="50" y="60" width="100" height="80" rx="8" fill="#ffffff" stroke="#c8ddff"></rect>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>À propos</h2>
+        <div class="about-grid">
+          <div>
+            <p>Je suis développeur web basé au Sénégal (domiciliee a rufisque). J'aime construire des expériences utilisateur performantes et accessibles. J'ai travaillé sur des  projets d etudes sites web d agence immobilier, de restaurant .. .</p>
+            <ul class="meta-list">
+              <li><strong>Expérience :</strong> 2+ ans</li>
+              <li><strong>Éducation :</strong> Licence en cours/ Auto-didacte</li>
+              <li><strong>Langues :</strong> Français, Anglais</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Ce que j'apporte</h3>
+            <ul>
+              <li>Interfaces réactives et performantes</li>
+              <li>HTML sémantique & accessibilité</li>
+              <li>Code maintenable, tests et CI/CD</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projets</h2>
+        <p class="muted">Sélection de projets récents — clique pour voir plus de détails.</p>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Projet 1 -->
+          <article class="project-card" data-title="agence immobilier" data-desc="site web d agence immobilier , html5 , css ." data-links='{"demo":"https://example.com","code":"https://github.com/tonnom/todo-app"}'>
+            <div class="project-thumb" aria-hidden="true">
+              <svg viewBox="0 0 200 100"><rect width="200" height="100" rx="8" fill="#f4f7ff"/></svg>
+            </div>
+            <div class="project-body">
+                <img src="C:\Users\Lenovo\Desktop\site de portfolio\image\Capture d'écran 2025-10-20 113133.png" alt="Aperçu du projet" class="project-image">
+              <h3>agence immobilier </h3>
+              <p class="project-short">gestion des programmes en cour avec filtres .</p>
+              <div class="project-actions">
+                <button class="btn btn-sm view-project">Voir</button>
+                <a class="link small" href="https://github.com/Danieldiene3x-jpg/agence-diaw-immobilier/blob/4e0640b97f70cf25b960a10d04bfceb47c3c8780/site.html" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 2 -->
+          <article class="project-card" data-title="Site e-commerce" data-desc="Site web de restaurant ." data-links='{"demo":"https://example-shop.example","code":"https://github.com/tonnom/shop"}'>
+            <div class="project-thumb" aria-hidden="true">
+              <svg viewBox="0 0 200 100"><rect width="200" height="100" rx="8" fill="#fff7f0"/></svg>
+            </div>
+            
+              <div class="project-body">
+                 <img src="C:\Users\Lenovo\Desktop\site de portfolio\image\teranga dakar.png" class="project-image">
+              
+              <h3>restaurant teranga Dakar</h3>
+              <p class="project-short">acceuil , menu ,offres special, reservation.....</p>
+              <div class="project-actions">
+                <button class="btn btn-sm view-project">Voir</button>
+                <a class="link small" href="https://github.com/Danieldiene3x-jpg/teranga-Dakar/blob/00c9a87060dc044b9647f8f679fda3df289a1564/index.html" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Ajoute d'autres projets ici -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Compétences</h2>
+        <div class="skills-grid">
+          <div class="skill">
+            <h4>Frontend</h4>
+            <p>HTML, CSS (Sass), JavaScript, React, Vue</p>
+          </div>
+          <div class="skill">
+            <h4>Backend</h4>
+            <p>Node.js, L</p>
+          </div>
+          <div class="skill">
+            <h4>Outils</h4>
+            <p>Git, boostrap,vs code, CI/CD</p>
+          </div>
+          <div class="skill">
+            <h4>Autres</h4>
+            <p>Accessibilité, Performance (Lighthouse), SEO</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Tu veux bosser ensemble ? Envoie-moi un message.</p>
+
+        <form class="contact-form" action="mailto:ton.email@example.com" method="post" enctype="text/plain">
+          <label>
+            <span>nom</span>
+            <input type="text" name="name" required>
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required>
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <div class="form-actions">
+            <button class="btn" type="submit">Envoyer</button>
+            <a class="btn btn-ghost" href="mailto:ton.email@example.com">Ou envoie un mail</a>
+          </div>
+        </form>
+
+        <div class="contact-ways">
+          <p><strong>GitHub :</strong> <a href="https://github.com/Danieldiene3x-jpg?tab=repositories" target="_blank" rel="noopener">github.com/daniel diene</a></p>
+          
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Daniel diene — Développeur web. <small class="muted">pret a vous servir</small></p>
+    </div>
+  </footer>
+
+  <!-- Modal project detail -->
+  <div id="project-modal" class="modal" role="dialog" aria-hidden="true" aria-labelledby="modal-title">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Fermer la fenêtre">✕</button>
+      <h3 id="modal-title"></h3>
+      <p id="modal-desc"></p>
+      <div id="modal-links"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
